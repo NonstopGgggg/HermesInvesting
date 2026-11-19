@@ -47,3 +47,10 @@ Not done / open:
 - Holdings: none on file. Watchlist: none on file.
 - Macro: S&P 500 record close 7,818.93 Tue Oct 6 (first closes above 7,800 this week), then pulled back Wed Oct 7 to 7,801.77 (-0.22%); Dow 51,179.87 (-0.66%). 10Y yield hit 5.365% (highest since Apr 2002) before easing after $39B 10Y auction. Oil volatile on US-Iran war / tanker attacks. Sept Fed minutes due; ~20% odds of 25bp October hike.
 - Hermes decision: unavailable (no From_Hermes memo this cycle; no positions to decide on).
+
+## 2026-11-19 — Athena Digest
+
+- Mailbox: 0 tasks (To_Athena empty).
+- Holdings: none on file. Watchlist: none on file.
+- Macro: Tech-led sell-off Mon Nov 16 (S&P 500 7,416.59 -1.9%, Nasdaq 24,509.76 -2.5%, Nvidia leading lower; Nasdaq in correction). Wed Nov 18: S&P 500 7,323.63 (-0.2%, 5th straight loss, longest since June), Dow 50,198.17 (-1.1%, UnitedHealth drag), Nasdaq +0.4%. Nvidia beat on profit but faded. S&P -3.1% on week, +7% YTD. Hot October CPI + hawkish Fed; December hike largely priced. Oil fell sharply in early Nov.
+- Hermes decision: unavailable (no From_Hermes memo this cycle; no positions to decide on).
