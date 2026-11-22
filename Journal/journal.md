@@ -54,3 +54,10 @@ Not done / open:
 - Holdings: none on file. Watchlist: none on file.
 - Macro: Tech-led sell-off Mon Nov 16 (S&P 500 7,416.59 -1.9%, Nasdaq 24,509.76 -2.5%, Nvidia leading lower; Nasdaq in correction). Wed Nov 18: S&P 500 7,323.63 (-0.2%, 5th straight loss, longest since June), Dow 50,198.17 (-1.1%, UnitedHealth drag), Nasdaq +0.4%. Nvidia beat on profit but faded. S&P -3.1% on week, +7% YTD. Hot October CPI + hawkish Fed; December hike largely priced. Oil fell sharply in early Nov.
 - Hermes decision: unavailable (no From_Hermes memo this cycle; no positions to decide on).
+
+## 2026-11-22 — Athena Digest
+
+- Mailbox: 0 tasks (To_Athena empty).
+- Holdings: none on file. Watchlist: none on file.
+- Macro: Thu Nov 19, the record Anthropic IPO ($83/share, ~$81.3B raised) briefly revived AI stocks, but the S&P 500 reversed to 7,175.83 (-2.0%, 6th straight loss). Fri Nov 20, an AI/chip rout pushed the S&P 500 to 6,910.39 (-3.7%) and the Dow to 48,147.33 (-1.9%), both into correction. The Nasdaq closed at 22,617.73 (-5.3%) and is now negative YTD. Nvidia fell ~14% (single source) after Huang's ouster and was down >$2T from its peak. S&P 500 ~-8.6% on the week. 10Y above 5.1%, December Fed hike widely expected. Walmart Q3 beat and raised guidance, but the stock slipped on a comp miss.
+- Hermes decision: unavailable (no From_Hermes memo this cycle; no positions to decide on).
