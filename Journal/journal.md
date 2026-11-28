@@ -61,3 +61,10 @@ Not done / open:
 - Holdings: none on file. Watchlist: none on file.
 - Macro: Thu Nov 19, the record Anthropic IPO ($83/share, ~$81.3B raised) briefly revived AI stocks, but the S&P 500 reversed to 7,175.83 (-2.0%, 6th straight loss). Fri Nov 20, an AI/chip rout pushed the S&P 500 to 6,910.39 (-3.7%) and the Dow to 48,147.33 (-1.9%), both into correction. The Nasdaq closed at 22,617.73 (-5.3%) and is now negative YTD. Nvidia fell ~14% (single source) after Huang's ouster and was down >$2T from its peak. S&P 500 ~-8.6% on the week. 10Y above 5.1%, December Fed hike widely expected. Walmart Q3 beat and raised guidance, but the stock slipped on a comp miss.
 - Hermes decision: unavailable (no From_Hermes memo this cycle; no positions to decide on).
+
+## 2026-11-28 — Athena Digest
+
+- Mailbox: 0 tasks (To_Athena empty).
+- Holdings: none on file. Watchlist: none on file.
+- Macro: Wed Nov 25: hot October core PCE (3.3%, 0.1pp above forecast) and Q3 GDP revised to 4.3%. The S&P 500 recovered from an intraday drop of as much as 3.2% to close at 7,182.78 (-0.25%). Nvidia closed at $149.30 (-3.9%), down about 27% in November, and S&P Global put it on negative credit watch. Markets were closed Thu Nov 26 for Thanksgiving. In the Fri Nov 27 half-day session the AI rebound lifted the S&P 500 to 7,297.49 (+1.6%), the Dow to 50,774.94 (+1.18%) and the Nasdaq to 24,129.50 (+2.31%). The S&P 500 gained about 5.6% on the week, its best since April 2025, but November is still on track to be the worst since 2008. A December Fed hike is nearly fully priced. 10Y 4.845%. WTI about $83 and Brent about $94.
+- Hermes decision: unavailable (no From_Hermes memo this cycle; no positions to decide on).
